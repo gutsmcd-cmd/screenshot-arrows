@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png', 'share-target-sw.js'],
       manifest: {
-        id: '/yajirushi-ippatsu/',
+        id: '/screenshot-arrows/',
         name: 'Screenshot Arrows',
         short_name: 'Arrows',
         description: 'Add arrows, boxes, highlights and text to screenshots. Processed on your device only. Free, no ads, no login.',

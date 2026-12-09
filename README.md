@@ -1,4 +1,4 @@
-# 矢印一発（yajirushi-ippatsu）
+# 矢印一発（screenshot-arrows）
 
 スクリーンショットに矢印・枠・マーカー・文字ラベルを入れて、PNG で保存／共有できる PWA。Canvas ベースで、指でも操作しやすい作りです。
 
@@ -29,7 +29,7 @@ npm run preview   # 本番ビルドのプレビュー
 
 ## デプロイ
 
-GitHub Pages：`.github/workflows/pages.yml`（npm ci → build → `dist` をアップロード → deploy-pages）。`base: './'` なのでサブパス（`/yajirushi-ippatsu/`）でも動きます。
+GitHub Pages：`.github/workflows/pages.yml`（npm ci → build → `dist` をアップロード → deploy-pages）。`base: './'` なのでサブパス（`/screenshot-arrows/`）でも動きます。
 
 ## プライバシー
 
